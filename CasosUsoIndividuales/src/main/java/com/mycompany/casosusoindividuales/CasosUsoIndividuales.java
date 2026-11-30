@@ -4,6 +4,8 @@
 
 package com.mycompany.casosusoindividuales;
 
+import presentacion.VistaMenuPrincipal;
+
 /**
  *
  * @author 52644
@@ -11,6 +13,6 @@ package com.mycompany.casosusoindividuales;
 public class CasosUsoIndividuales {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+         new VistaMenuPrincipal().setVisible(true);
     }
 }
